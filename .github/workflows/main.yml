@@ -1,0 +1,8 @@
+name: Test Shared Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    uses: Takeshy01/shared-workflows/.github/workflows/java-build.yml@main
